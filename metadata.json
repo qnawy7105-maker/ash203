@@ -1,0 +1,6 @@
+{
+  "name": "ترياق - لوحة التحكم",
+  "description": "لوحة تحكم ذكية تفاعلية متكاملة ومؤتمتة بالكامل لإدارة منتجات، مستودعات، مدونة، واستشارات منصة ترياق العشبية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
