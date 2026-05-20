@@ -29,7 +29,11 @@
     "autoprefixer": "^10.4.21",
     "esbuild": "^0.25.0",
     "tailwindcss": "^4.1.14",
+<<<<<<< HEAD
     "tsx": "^4.22.3",
+=======
+    "tsx": "^4.21.0",
+>>>>>>> 49790784a3e20e5171cc3b1abff22c3e57d94d5b
     "typescript": "~5.8.2",
     "vite": "^6.2.3"
   }
